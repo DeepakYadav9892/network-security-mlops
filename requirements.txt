@@ -1,0 +1,7 @@
+python-dotenv
+openai
+pandas
+numpy
+scikit-learn
+pymongo
+flask
