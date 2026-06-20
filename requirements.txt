@@ -5,3 +5,13 @@ numpy
 scikit-learn
 pymongo
 flask
+setuptools
+certifi
+pymongo[srv]
+mlflow
+pyaml
+dagshub
+fastapi
+uvicorn
+python-multipart
+
